@@ -1,0 +1,6 @@
+{
+  "name": "Samir AI",
+  "description": "Your Smart AI Assistant - Advanced AI Chatbot Web App",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
